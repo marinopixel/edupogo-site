@@ -173,6 +173,20 @@ h1 em { color: var(--accent); font-style: normal; font-weight: inherit; }
   border-radius: 15px;
   background: var(--white);
 }
+#about-title { margin-bottom: 14px; }
+.card, .about-panel {
+  box-shadow: 0 2px 4px #1725390a, 0 10px 22px #263d6310;
+}
+.card:focus-within {
+  border-color: #9db6da;
+  box-shadow: 0 4px 9px #17253912, 0 13px 25px #263d6318;
+}
+@media (hover: hover) {
+  .card:hover {
+    border-color: #b7cae5;
+    box-shadow: 0 4px 9px #17253912, 0 13px 25px #263d6318;
+  }
+}
 .about-panel p { max-width: 62ch; margin-top: 6px; color: var(--muted); }
 .about-panel a { color: var(--accent); overflow-wrap: anywhere; }
 #contact { padding-block: 4px; }
@@ -254,14 +268,16 @@ footer {
 </div>
 </section>
 
-<section class="section about-panel" id="about" aria-labelledby="about-title">
-  <div>
-    <h2 class="section-title" id="about-title">About Us</h2>
-    <p>Edupogo LLC is a family-owned software company based in the United States. We believe good software can improve everyday life for everyone. We build easy-to-use apps that help people save time, stay organized, and learn with confidence.</p>
-  </div>
-  <div id="contact">
-    <h3>Contact</h3>
-    <a href="mailto:support@edupogo.com">support@edupogo.com</a>
+<section class="section" id="about" aria-labelledby="about-title">
+  <h2 class="section-title" id="about-title">About Us</h2>
+  <div class="about-panel">
+    <div>
+      <p>Edupogo LLC is a family-owned software company based in the United States. We believe good software can improve everyday life for everyone. We build easy-to-use apps that help people save time, stay organized, and learn with confidence.</p>
+    </div>
+    <div id="contact">
+      <h3>Contact</h3>
+      <a href="mailto:support@edupogo.com">support@edupogo.com</a>
+    </div>
   </div>
 </section>
 </main>
