@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Pogo JW Assembly Notes",
+  "short_name": "Assembly Notes",
+  "description": "A private notebook for Regional, Circuit, and International assemblies.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7faff",
+  "theme_color": "#2453a7",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
